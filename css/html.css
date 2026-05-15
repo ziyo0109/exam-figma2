@@ -1,0 +1,323 @@
+*{
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: sans-serif;
+}
+section{
+    width: 100%;
+    /* background-color: aqua; */
+}
+header{
+    width: 100%;
+    height: 60px;
+    background-color: rgb(244, 247, 249);
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 80%;
+}
+ header nav ul{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+ul li a{
+    color: black;
+    font-size: 15px;
+    font-weight: 600;
+}
+header__logo img{
+    width: 100px;
+    display: flex;
+    align-items: start;
+}
+.header__icons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+.homepage{
+    width: 100%;
+    height: 480px;
+    background-image: url(/img/scandinavian-interior-mockup-wall-decal-background\ 1.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.homepage__content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+.homepage__title{
+    width: 400px;
+    /* height: 250px; */
+    background-color: #FFF3E3;
+    padding: 30px;
+    margin-left: 800px;
+}
+.homepage__title b{
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-family: monospace;
+}
+.homepage__title h1{
+    font-size: 35px;
+    color: #B88E2F;
+    font-weight: 900;
+}
+.homepage__title p{
+    font-size: 12px;
+    font-weight: 600;
+    color: #333333;
+    margin: 10px 0px 10px;
+}
+.homepage__title button{
+    padding: 10px 20px;
+        background-color: #B88E2F;
+        color: white;
+        border: none;
+        font-size: 10px;
+        font-weight: 800;
+        cursor: pointer;
+}
+.range{
+    width: 100%;
+    /* height: 500px; */
+    text-align: center;
+    /* background-color: #B88E2F; */
+    padding: 20px;
+}
+.range h1{
+    font-size: 27px;
+    font-weight: 900;
+    color: #333333;
+}
+.range__title p{
+    font-size: 15px;
+    font-weight: 700;
+    margin: 10px 0px 10px;
+    color: #666666;
+}
+.range__card{
+    width: 100%;
+    /* height: 400px; */
+    /* background-color: red; */
+    align-items: center;
+    display: flex;
+    justify-content: space-evenly;
+}
+.card2 p{
+    font-weight: 800;
+    font-size: 15px;
+    padding-top: 10px;
+}
+.products{
+    width: 100%;
+    /* height: 700px; */
+    /* background-color: red; */
+}
+.products h2{
+    font-size: 27px;
+    font-weight: 900;
+    color: #333333;
+    text-align: center;
+}
+.products__cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    display: none;
+}
+.products__cards img{
+    width: 230px;
+    height: 200px;
+}
+.products__cardcha{
+    width: 230px;
+    height: 200px;
+    /* padding: 10px; */
+    align-items: center;
+    background-color: #F4F5F7;
+    margin-top: 80px;
+    margin-left: 50px;
+}
+.cardcha__title{
+    padding: 10px;
+    line-height: 1.5;
+}
+.cardcha__title h3{
+    font-size: 15px;
+    font-weight: 800;
+    color: #333333;
+}
+.cardcha__title h6{
+    font-size: 12px;
+    font-weight: 600;
+    color: #666666;
+}
+.cardcha__title p{
+    font-weight: 600;
+}
+.cardcha__title  span{
+    font-size: 12px;
+    text-decoration: line-through;
+    color: #999999;
+    font-weight: 400;
+    margin-left: 10px;
+}
+.aside{
+    width: 100%;
+    height: 400px;
+    background-color: #FCF8F3;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+.aside__title{
+    width: 400px;
+    height: 250px;
+    padding: 30px;
+}
+.aside__title h1{
+    font-size: 27px;
+    font-weight: 900;
+    color: #333333;
+}
+.aside__title p{
+    font-size: 15px;
+    font-weight: 700;
+    margin: 10px 0px 10px;
+    color: #666666;
+}
+.aside__title button{
+    padding: 10px 20px;
+    background-color: #B88E2F;
+    color: white;
+    border: none;
+    font-size: 10px;
+    font-weight: 800;
+    cursor: pointer;
+}
+.furnuture__imgs{
+    width: 100%;
+    margin-top: 30px;
+}
+.furnuture__title p{
+    font-weight: 900;
+    color: #666666;
+    line-height: 1.5;
+    text-align: center;
+}
+.furnuture__title h2{
+    font-size: 27px;
+    font-weight: 900;
+    color: #333333;
+    text-align: center;
+}
+.furnutures{
+    padding-left: 70px;
+}
+footer{
+    width: 100%;
+    height: 200px;
+    background-color: #F4F5F7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.funiro{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 150px;
+    line-height: 2;
+    border-bottom: #666666 solid 1px;
+    padding: 10px;
+}
+.funiro h3{
+    font-size: 18px;
+    font-weight: 800;
+}
+.funiro p{
+    font-size: 12px;
+    font-weight: 400;
+    color: #666666;
+    border-bottom: #666666 solid 1px;
+}
+
+@media (max-width: 480px) {
+    header nav ul {
+        gap: 10px;
+    }
+    .header__icons{
+        display: none;
+    }
+    ul li a {
+        font-size: 13px;
+    }
+
+    .homepage {
+        height: 350px;
+    }
+
+    .homepage__title {
+        display: none;
+    }
+
+    .homepage__title h1 {
+        font-size: 20px;
+    }
+
+    .homepage__title b {
+        font-size: 9px;
+    }
+    .range h1,
+    .products h2,
+    .aside__title h1,
+    .furnuture__title h2 {
+        font-size: 22px;
+    }
+
+    .card2 img {
+        display: none;
+    }
+
+    .products__cardcha {
+        width: 90vw;
+    }
+
+    .products__cardcha img {
+        width: 100%;
+        height: 220px;
+    }
+    footer{
+        display: none;
+    }
+    .furnutures img {
+        width: 120px;
+        height: 120px;
+    }
+    .aside__imgs{
+        display: none;
+    }
+    .aside__title {
+        padding: 15px;
+    }
+
+    .funiro {
+        gap: 20px;
+    }
+}
